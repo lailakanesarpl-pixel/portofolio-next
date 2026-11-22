@@ -1,7 +1,7 @@
-
 "use client";
 
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
 
 export default function FormKontak() {
   const [status, setStatus] = useState("");
@@ -14,10 +14,7 @@ export default function FormKontak() {
   }
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="space-y-5 rounded-2xl border border-border bg-card p-6 shadow-md"
-    >
+    <form onSubmit={handleSubmit} className="space-y-5">
       <div>
         <h2 className="text-2xl font-bold text-primary">
           Hubungi Saya
@@ -94,12 +91,9 @@ export default function FormKontak() {
         />
       </div>
 
-      <button
-        type="submit"
-        className="w-full rounded-lg bg-aksen px-5 py-3 font-semibold text-white transition hover:opacity-90"
-      >
+      <Button type="submit" size="lg" className="w-full">
         Kirim Pesan
-      </button>
+      </Button>
 
       {status && (
         <p className="rounded-lg bg-muted p-3 text-sm text-foreground">

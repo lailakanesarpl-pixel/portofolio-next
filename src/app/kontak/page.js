@@ -1,5 +1,10 @@
-
 import FormKontak from "../../components/FormKontak";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export const metadata = {
   title: "Kontak | Laila Nur Abidah",
@@ -26,39 +31,46 @@ export default function KontakPage() {
       </header>
 
       {/* FORM DAN INFORMASI KONTAK */}
-      <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-[minmax(0,2fr)_minmax(10rem,1fr)] md:gap-5">
+      <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-[minmax(0,2fr)_minmax(10rem,1fr)] md:gap-5">
 
-        <FormKontak />
+        <Card>
+          <CardContent>
+            <FormKontak />
+          </CardContent>
+        </Card>
 
-        <aside className="rounded-xl border border-border bg-card p-5 shadow-sm md:p-6">
-          <h2 className="text-xl font-bold text-foreground">
-            Temukan Saya di
-          </h2>
+        <Card>
+          <CardHeader>
+            <CardTitle className="text-xl font-bold text-primary">
+              Temukan Saya di
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <ul className="space-y-3">
+              {/* GITHUB */}
+              <li>
+                <a
+                  href="https://github.com/lailakanesarpl-pixel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-medium text-aksen hover:underline"
+                >
+                  GitHub
+                </a>
+              </li>
 
-          <ul className="mt-3 space-y-3">
-            {/* GITHUB */}
-            <li>
-              <a
-                href="https://github.com/lailakanesarpl-pixel"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm font-medium text-aksen hover:underline"
-              >
-                GitHub
-              </a>
-            </li>
-
-            {/* EMAIL */}
-            <li>
-              <a
-                href="mailto:lailakanesarpl@gmail.com"
-                className="break-all text-sm font-medium text-aksen hover:underline"
-              >
-                emailkamu@gmail.com
-              </a>
-            </li>
-          </ul>
-        </aside>
+              {/* EMAIL */}
+              <li>
+                <a
+                  href="mailto:lailakanesarpl@gmail.com"
+                  className="break-all text-sm font-medium text-aksen hover:underline"
+                >
+                  lailakanesarpl@gmail.com
+                </a>
+              </li>
+            </ul>
+          </CardContent>
+        </Card>
 
       </div>
     </main>

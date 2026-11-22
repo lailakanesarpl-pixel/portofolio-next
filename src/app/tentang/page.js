@@ -1,3 +1,9 @@
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export const metadata = {
   title: "Tentang Saya | Laila Nur Abidah",
@@ -48,128 +54,141 @@ export default function Tentang() {
       </header>
 
       {/* PERKENALAN */}
-      <section className="rounded-2xl bg-card p-6 shadow-sm">
-        <h2 className="mb-4 text-xl font-bold text-primary">
-          Perkenalan
-        </h2>
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-xl font-bold text-primary">
+            Perkenalan
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <p className="leading-7 text-muted-foreground">
+            Halo, saya{" "}
+            <span className="font-semibold text-primary">
+              Laila Nur Abidah
+            </span>
+            . Saya adalah siswa SMK jurusan Rekayasa Perangkat Lunak (RPL)
+            yang sedang belajar membuat website dan mengembangkan kemampuan
+            di bidang teknologi.
+          </p>
 
-        <p className="leading-7 text-muted-foreground">
-          Halo, saya{" "}
-          <span className="font-semibold text-primary">
-            Laila Nur Abidah
-          </span>
-          . Saya adalah siswa SMK jurusan Rekayasa Perangkat Lunak (RPL)
-          yang sedang belajar membuat website dan mengembangkan kemampuan
-          di bidang teknologi.
-        </p>
-
-        <p className="mt-3 leading-7 text-muted-foreground">
-          Saya tertarik dengan dunia website, desain, dan pemrograman.
-          Saya senang mencoba hal baru dan terus belajar untuk meningkatkan
-          kemampuan saya dalam membuat website yang menarik dan bermanfaat.
-        </p>
-      </section>
+          <p className="mt-3 leading-7 text-muted-foreground">
+            Saya tertarik dengan dunia website, desain, dan pemrograman.
+            Saya senang mencoba hal baru dan terus belajar untuk meningkatkan
+            kemampuan saya dalam membuat website yang menarik dan bermanfaat.
+          </p>
+        </CardContent>
+      </Card>
 
       {/* HOBI DAN CITA-CITA */}
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
 
         {/* HOBI */}
-        <section className="rounded-2xl bg-card p-6 shadow-sm">
-          <h2 className="mb-4 text-xl font-bold text-primary">
-            Hobi
-          </h2>
-
-          <ul className="list-inside list-disc space-y-2 text-muted-foreground">
-            <li>Mendengarkan musik</li>
-            <li>Membuat desain</li>
-            <li>Belajar membuat website</li>
-          </ul>
-        </section>
+        <Card>
+          <CardHeader>
+            <CardTitle className="text-xl font-bold text-primary">
+              Hobi
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <ul className="list-inside list-disc space-y-2 text-muted-foreground">
+              <li>Mendengarkan musik</li>
+              <li>Membuat desain</li>
+              <li>Belajar membuat website</li>
+            </ul>
+          </CardContent>
+        </Card>
 
         {/* CITA-CITA */}
-        <section className="rounded-2xl bg-card p-6 shadow-sm">
-          <h2 className="mb-4 text-xl font-bold text-primary">
-            Cita-cita
-          </h2>
+        <Card>
+          <CardHeader>
+            <CardTitle className="text-xl font-bold text-primary">
+              Cita-cita
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="mb-3 text-muted-foreground">
+              Saya ingin menjadi{" "}
+              <span className="font-bold text-primary">
+                Junior Web Developer
+              </span>
+              .
+            </p>
 
-          <p className="mb-3 text-muted-foreground">
-            Saya ingin menjadi{" "}
-            <span className="font-bold text-primary">
-              Junior Web Developer
-            </span>
-            .
-          </p>
-
-          <ol className="list-inside list-decimal space-y-2 text-muted-foreground">
-            <li>Menguasai HTML, CSS, dan JavaScript</li>
-            <li>Mempelajari React dan Next.js</li>
-            <li>Membuat berbagai project website</li>
-            <li>Mendapatkan pengalaman melalui magang</li>
-          </ol>
-        </section>
+            <ol className="list-inside list-decimal space-y-2 text-muted-foreground">
+              <li>Menguasai HTML, CSS, dan JavaScript</li>
+              <li>Mempelajari React dan Next.js</li>
+              <li>Membuat berbagai project website</li>
+              <li>Mendapatkan pengalaman melalui magang</li>
+            </ol>
+          </CardContent>
+        </Card>
 
       </div>
 
       {/* KEMAMPUAN */}
-      <section className="rounded-2xl bg-card p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-primary">
-          Kemampuan
-        </h2>
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-2xl font-bold text-primary">
+            Kemampuan
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <p className="mb-5 text-muted-foreground">
+            Beberapa kemampuan yang sudah saya pelajari dan sedang saya
+            kembangkan:
+          </p>
 
-        <p className="mb-5 text-muted-foreground">
-          Beberapa kemampuan yang sudah saya pelajari dan sedang saya
-          kembangkan:
-        </p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {kemampuan.map((item) => (
+              <div
+                key={item.nama}
+                className="rounded-xl border border-border p-5 transition hover:-translate-y-1 hover:shadow-md"
+              >
+                <h3 className="font-bold text-primary">{item.nama}</h3>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {kemampuan.map((item) => (
-            <div
-              key={item.nama}
-              className="rounded-xl border border-border p-5 transition hover:-translate-y-1 hover:shadow-md"
-            >
-              <h3 className="font-bold text-primary">
-                {item.nama}
-              </h3>
-
-              <p className="mt-2 text-sm text-muted-foreground">
-                Level: {item.level}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Level: {item.level}
+                </p>
+              </div>
+            ))}
+          </div>
+        </CardContent>
+      </Card>
 
       {/* JADWAL BELAJAR */}
-      <section className="rounded-2xl bg-card p-6 shadow-sm">
-        <h2 className="mb-4 text-xl font-bold text-primary">
-          Jadwal Belajar
-        </h2>
-
-        <div className="overflow-x-auto rounded-lg border border-border">
-          <table className="w-full border-collapse text-left text-sm">
-            <thead>
-              <tr className="bg-utama text-white">
-                <th className="p-3 font-semibold">Hari</th>
-                <th className="p-3 font-semibold">Waktu</th>
-                <th className="p-3 font-semibold">Kegiatan</th>
-              </tr>
-            </thead>
-
-            <tbody className="text-muted-foreground">
-              {jadwalBelajar.map((item) => (
-                <tr
-                  key={item.hari}
-                  className="border-b border-border last:border-0"
-                >
-                  <td className="p-3 font-medium">{item.hari}</td>
-                  <td className="p-3">{item.waktu}</td>
-                  <td className="p-3">{item.kegiatan}</td>
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-xl font-bold text-primary">
+            Jadwal Belajar
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <div className="overflow-x-auto rounded-lg border border-border">
+            <table className="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr className="bg-utama text-white">
+                  <th className="p-3 font-semibold">Hari</th>
+                  <th className="p-3 font-semibold">Waktu</th>
+                  <th className="p-3 font-semibold">Kegiatan</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+              </thead>
+
+              <tbody className="text-muted-foreground">
+                {jadwalBelajar.map((item) => (
+                  <tr
+                    key={item.hari}
+                    className="border-b border-border last:border-0"
+                  >
+                    <td className="p-3 font-medium">{item.hari}</td>
+                    <td className="p-3">{item.waktu}</td>
+                    <td className="p-3">{item.kegiatan}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </CardContent>
+      </Card>
 
     </main>
   );

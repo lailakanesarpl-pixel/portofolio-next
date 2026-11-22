@@ -1,7 +1,7 @@
-
 "use client";
 
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
 
 export default function TombolTema() {
   const [gelap, setGelap] = useState(false);
@@ -12,12 +12,13 @@ export default function TombolTema() {
   }
 
   return (
-    <button
+    <Button
       type="button"
+      variant="outline"
       onClick={gantiTema}
-      className="rounded-lg border border-white px-3 py-1 text-sm font-semibold text-white hover:border-aksen hover:bg-aksen"
+      className="border-white bg-transparent text-white hover:bg-aksen hover:text-white"
     >
       {gelap ? "☀️ Mode Terang" : "🌙 Mode Gelap"}
-    </button>
+    </Button>
   );
 }
