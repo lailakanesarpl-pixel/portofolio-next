@@ -12,15 +12,15 @@ export default function KontakPage() {
 
       {/* JUDUL */}
       <header className="mb-8">
-        <p className="font-semibold text-red-700">
+        <p className="font-semibold text-aksen">
           Ada pertanyaan?
         </p>
 
-        <h1 className="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">
+        <h1 className="mt-2 text-3xl font-bold text-foreground md:text-4xl">
           Hubungi Saya
         </h1>
 
-        <p className="mt-3 max-w-2xl leading-7 text-slate-600">
+        <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">
           Punya pertanyaan atau ingin bekerja sama? Isi formulir berikut.
         </p>
       </header>
@@ -30,8 +30,8 @@ export default function KontakPage() {
 
         <FormKontak />
 
-        <aside className="rounded-xl border border-slate-200 bg-white dark:bg-gray-800 p-5 shadow-sm md:p-6">
-          <h2 className="text-xl font-bold text-slate-900">
+        <aside className="rounded-xl border border-border bg-card p-5 shadow-sm md:p-6">
+          <h2 className="text-xl font-bold text-foreground">
             Temukan Saya di
           </h2>
 
@@ -42,7 +42,7 @@ export default function KontakPage() {
                 href="https://github.com/lailakanesarpl-pixel"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm font-medium text-red-700 hover:underline"
+                className="text-sm font-medium text-aksen hover:underline"
               >
                 GitHub
               </a>
@@ -52,7 +52,7 @@ export default function KontakPage() {
             <li>
               <a
                 href="mailto:lailakanesarpl@gmail.com"
-                className="break-all text-sm font-medium text-red-700 hover:underline"
+                className="break-all text-sm font-medium text-aksen hover:underline"
               >
                 emailkamu@gmail.com
               </a>

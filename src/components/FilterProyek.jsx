@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import ProyekCard from "./ProyekCard";
+import { Button } from "@/components/ui/button";
 
 const daftarkategori = [
   "Semua",
@@ -33,27 +34,27 @@ export default function FilterProyek({ proyek }) {
     <div className="mt-8">
       <div className="flex flex-wrap gap-2">
         {daftarkategori.map((k) => (
-          <button
+          <Button
             key={k}
             type="button"
+            variant={kategori === k ? "default" : "outline"}
             onClick={() => setKategori(k)}
-            className={
-              kategori === k
-                ? "rounded-full border border-blue-600 bg-blue-600 px-4 py-1 text-sm font-semibold text-white"
-                : "rounded-full border border-gray-400 px-4 py-1 text-sm font-semibold text-gray-700 dark:border-sky-200 dark:text-sky-200"
-            }
+            className="rounded-full px-4 py-1 text-sm font-semibold"
           >
             {k}
-          </button>
+          </Button>
         ))}
       </div>
 
-      <p className="mt-4 text-gray-700 dark:text-gray-300">
+      <p className="mt-4 text-muted-foreground">
         Kategori terpilih: {kategori}
       </p>
 
       <div className="mt-6">
-        <label htmlFor="cari" className="block font-semibold">
+        <label
+          htmlFor="cari"
+          className="block font-semibold text-foreground"
+        >
           Cari proyek
         </label>
 
@@ -63,20 +64,21 @@ export default function FilterProyek({ proyek }) {
           value={kata}
           onChange={(e) => setKata(e.target.value)}
           placeholder="Contoh: Modul 1"
-          className="mt-2 w-full rounded-lg border border-gray-400 bg-white p-2 dark:border-gray-600 dark:bg-gray-800 md:w-80"
+          className="mt-2 w-full rounded-lg border border-input bg-background p-2 text-foreground placeholder:text-muted-foreground md:w-80"
         />
 
         {kata !== "" && (
-          <button
+          <Button
             type="button"
+            variant="link"
             onClick={() => setKata("")}
-            className="ml-3 text-sm font-semibold text-blue-600 hover:underline"
+            className="mt-2 px-0 text-aksen"
           >
             Hapus pencarian
-          </button>
+          </Button>
         )}
 
-        <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
+        <p className="mt-4 text-sm text-muted-foreground">
           Menampilkan {hasil.length} dari {proyek.length} proyek
         </p>
       </div>
@@ -90,7 +92,7 @@ export default function FilterProyek({ proyek }) {
       </div>
 
       {hasil.length === 0 && (
-        <p className="mt-6 rounded-xl border-2 border-dashed border-gray-400 p-6 text-center text-gray-600 dark:text-gray-300">
+        <p className="mt-6 rounded-xl border-2 border-dashed border-border p-6 text-center text-muted-foreground">
           Belum ada proyek yang cocok.
         </p>
       )}

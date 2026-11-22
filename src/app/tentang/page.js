@@ -1,3 +1,4 @@
+
 export const metadata = {
   title: "Tentang Saya | Laila Nur Abidah",
   description:
@@ -5,30 +6,12 @@ export const metadata = {
 };
 
 const kemampuan = [
-  {
-    nama: "HTML",
-    level: "Menengah",
-  },
-  {
-    nama: "CSS",
-    level: "Menengah",
-  },
-  {
-    nama: "JavaScript",
-    level: "Dasar",
-  },
-  {
-    nama: "Git & GitHub",
-    level: "Dasar",
-  },
-  {
-    nama: "Canva",
-    level: "Mahir",
-  },
-  {
-    nama: "Next.js",
-    level: "Dasar",
-  },
+  { nama: "HTML", level: "Menengah" },
+  { nama: "CSS", level: "Menengah" },
+  { nama: "JavaScript", level: "Dasar" },
+  { nama: "Git & GitHub", level: "Dasar" },
+  { nama: "Canva", level: "Mahir" },
+  { nama: "Next.js", level: "Dasar" },
 ];
 
 const jadwalBelajar = [
@@ -55,24 +38,24 @@ export default function Tentang() {
 
       {/* JUDUL */}
       <header className="mb-8">
-        <h1 className="text-3xl font-bold text-utama dark:text-sky-200 md:text-4xl">
+        <h1 className="text-3xl font-bold text-primary md:text-4xl">
           Tentang Saya
         </h1>
 
-        <p className="mt-2 text-slate-600">
+        <p className="mt-2 text-muted-foreground">
           Kenalan lebih dekat dengan saya dan perjalanan saya di dunia teknologi.
         </p>
       </header>
 
       {/* PERKENALAN */}
-      <section className="rounded-2xl bg-white dark:bg-gray-800 p-6 shadow-sm">
-        <h2 className="mb-4 text-xl font-bold text-utama dark:text-sky-200">
+      <section className="rounded-2xl bg-card p-6 shadow-sm">
+        <h2 className="mb-4 text-xl font-bold text-primary">
           Perkenalan
         </h2>
 
-        <p className="leading-7 text-slate-600">
+        <p className="leading-7 text-muted-foreground">
           Halo, saya{" "}
-          <span className="font-semibold text-utama dark:text-sky-200">
+          <span className="font-semibold text-primary">
             Laila Nur Abidah
           </span>
           . Saya adalah siswa SMK jurusan Rekayasa Perangkat Lunak (RPL)
@@ -80,7 +63,7 @@ export default function Tentang() {
           di bidang teknologi.
         </p>
 
-        <p className="mt-3 leading-7 text-slate-600">
+        <p className="mt-3 leading-7 text-muted-foreground">
           Saya tertarik dengan dunia website, desain, dan pemrograman.
           Saya senang mencoba hal baru dan terus belajar untuk meningkatkan
           kemampuan saya dalam membuat website yang menarik dan bermanfaat.
@@ -91,12 +74,12 @@ export default function Tentang() {
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
 
         {/* HOBI */}
-        <section className="rounded-2xl bg-white dark:bg-gray-800 p-6 shadow-sm">
-          <h2 className="mb-4 text-xl font-bold text-utama dark:text-sky-200">
+        <section className="rounded-2xl bg-card p-6 shadow-sm">
+          <h2 className="mb-4 text-xl font-bold text-primary">
             Hobi
           </h2>
 
-          <ul className="list-inside list-disc space-y-2 text-slate-600">
+          <ul className="list-inside list-disc space-y-2 text-muted-foreground">
             <li>Mendengarkan musik</li>
             <li>Membuat desain</li>
             <li>Belajar membuat website</li>
@@ -104,20 +87,20 @@ export default function Tentang() {
         </section>
 
         {/* CITA-CITA */}
-        <section className="rounded-2xl bg-white dark:bg-gray-800 p-6 shadow-sm">
-          <h2 className="mb-4 text-xl font-bold text-utama dark:text-sky-200">
+        <section className="rounded-2xl bg-card p-6 shadow-sm">
+          <h2 className="mb-4 text-xl font-bold text-primary">
             Cita-cita
           </h2>
 
-          <p className="mb-3 text-slate-600">
+          <p className="mb-3 text-muted-foreground">
             Saya ingin menjadi{" "}
-            <span className="font-bold text-utama dark:text-sky-200">
+            <span className="font-bold text-primary">
               Junior Web Developer
             </span>
             .
           </p>
 
-          <ol className="list-inside list-decimal space-y-2 text-slate-600">
+          <ol className="list-inside list-decimal space-y-2 text-muted-foreground">
             <li>Menguasai HTML, CSS, dan JavaScript</li>
             <li>Mempelajari React dan Next.js</li>
             <li>Membuat berbagai project website</li>
@@ -128,89 +111,63 @@ export default function Tentang() {
       </div>
 
       {/* KEMAMPUAN */}
-      <section className="rounded-2xl bg-white dark:bg-gray-800 p-6 shadow-sm">
-
-        <h2 className="mb-4 text-2xl font-bold text-utama dark:text-sky-200">
+      <section className="rounded-2xl bg-card p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-primary">
           Kemampuan
         </h2>
 
-        <p className="mb-5 text-slate-600">
+        <p className="mb-5 text-muted-foreground">
           Beberapa kemampuan yang sudah saya pelajari dan sedang saya
           kembangkan:
         </p>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-
           {kemampuan.map((item) => (
             <div
               key={item.nama}
-              className="rounded-xl border border-slate-100 p-5 transition hover:-translate-y-1 hover:shadow-md"
+              className="rounded-xl border border-border p-5 transition hover:-translate-y-1 hover:shadow-md"
             >
-              <h3 className="font-bold text-utama dark:text-sky-200">
+              <h3 className="font-bold text-primary">
                 {item.nama}
               </h3>
 
-              <p className="mt-2 text-sm text-slate-600">
+              <p className="mt-2 text-sm text-muted-foreground">
                 Level: {item.level}
               </p>
             </div>
           ))}
-
         </div>
       </section>
 
       {/* JADWAL BELAJAR */}
-      <section className="rounded-2xl bg-white dark:bg-gray-800 p-6 shadow-sm">
-
-        <h2 className="mb-4 text-xl font-bold text-utama dark:text-sky-200">
+      <section className="rounded-2xl bg-card p-6 shadow-sm">
+        <h2 className="mb-4 text-xl font-bold text-primary">
           Jadwal Belajar
         </h2>
 
-        <div className="overflow-x-auto rounded-lg border border-slate-100">
-
+        <div className="overflow-x-auto rounded-lg border border-border">
           <table className="w-full border-collapse text-left text-sm">
-
             <thead>
               <tr className="bg-utama text-white">
-                <th className="p-3 font-semibold">
-                  Hari
-                </th>
-
-                <th className="p-3 font-semibold">
-                  Waktu
-                </th>
-
-                <th className="p-3 font-semibold">
-                  Kegiatan
-                </th>
+                <th className="p-3 font-semibold">Hari</th>
+                <th className="p-3 font-semibold">Waktu</th>
+                <th className="p-3 font-semibold">Kegiatan</th>
               </tr>
             </thead>
 
-            <tbody className="text-slate-600">
-
+            <tbody className="text-muted-foreground">
               {jadwalBelajar.map((item) => (
                 <tr
                   key={item.hari}
-                  className="border-b border-slate-100 last:border-0"
+                  className="border-b border-border last:border-0"
                 >
-                  <td className="p-3 font-medium">
-                    {item.hari}
-                  </td>
-
-                  <td className="p-3">
-                    {item.waktu}
-                  </td>
-
-                  <td className="p-3">
-                    {item.kegiatan}
-                  </td>
+                  <td className="p-3 font-medium">{item.hari}</td>
+                  <td className="p-3">{item.waktu}</td>
+                  <td className="p-3">{item.kegiatan}</td>
                 </tr>
               ))}
-
             </tbody>
-
           </table>
-
         </div>
       </section>
 

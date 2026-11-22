@@ -1,25 +1,42 @@
 import Image from "next/image";
+import Link from "next/link";
+import { buttonVariants } from "@/components/ui/button";
 
 export default function Hero({ nama, tagline }) {
   return (
-    <div className="flex flex-col md:flex-row items-center gap-6">
+    <div className="flex flex-col items-center gap-6 md:flex-row">
       {/* FOTO PROFIL */}
-      <div className="w-32 h-32 rounded-full border-4 border-red-500 overflow-hidden shadow-md shrink-0 relative bg-slate-200">
-       <Image 
-          src="/foto-profil.jpg" // Pastikan nama file ini sama persis dengan yang ada di folder public
+      <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-aksen bg-muted shadow-md">
+        <Image
+          src="/foto-profil.jpg"
           alt="Foto Profil"
-          fill 
+          fill
+          sizes="128px"
           className="object-cover"
         />
       </div>
+
       {/* TEKS SAMBUTAN */}
       <div>
-        <h1 className="text-3xl md:text-4xl font-bold text-slate-900 mb-2">
+        <h1 className="mb-2 text-3xl font-bold text-foreground md:text-4xl">
           Halo, saya {nama}!
         </h1>
-        <p className="text-slate-600 text-base md:text-lg">
+
+        <p className="text-base text-muted-foreground md:text-lg">
           {tagline}
         </p>
+
+        <div className="mt-5 flex justify-center gap-3 md:justify-start">
+          <Link href="/proyek" className={buttonVariants({ size: "lg" })}>
+            Lihat Proyek
+          </Link>
+          <Link
+            href="/kontak"
+            className={buttonVariants({ variant: "outline", size: "lg" })}
+          >
+            Hubungi Saya
+          </Link>
+        </div>
       </div>
     </div>
   );

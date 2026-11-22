@@ -7,7 +7,7 @@ export default function DetailProyek({ data }) {
     <main className="mx-auto min-h-screen max-w-5xl px-4 py-10">
       <Link
         href="/proyek"
-        className="mb-8 inline-block font-semibold text-blue-600 hover:underline dark:text-sky-300"
+        className="mb-8 inline-block font-semibold text-primary hover:underline"
       >
         ← Kembali ke Daftar Proyek
       </Link>
@@ -17,27 +17,27 @@ export default function DetailProyek({ data }) {
           {data.kategori.map((kat, index) => (
             <span
               key={index}
-              className="rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold text-gray-700 dark:bg-gray-800 dark:text-sky-200"
+              className="rounded-full bg-muted px-3 py-1 text-xs font-semibold text-muted-foreground"
             >
               {kat}
             </span>
           ))}
         </div>
 
-        <p className="mb-2 text-sm text-gray-500 dark:text-gray-400">
+        <p className="mb-2 text-sm text-muted-foreground">
           {data.minggu}
         </p>
 
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-white md:text-4xl">
+        <h1 className="text-3xl font-bold text-foreground md:text-4xl">
           {data.judul}
         </h1>
 
-        <p className="mt-4 leading-relaxed text-gray-600 dark:text-gray-300">
+        <p className="mt-4 leading-relaxed text-muted-foreground">
           {data.deskripsi}
         </p>
       </div>
 
-      <div className="mb-10 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-md dark:border-gray-700 dark:bg-gray-800">
+      <div className="mb-10 overflow-hidden rounded-2xl border border-border bg-card shadow-md">
         <Image
           src={data.gambar}
           alt={`Tangkapan layar ${data.judul}`}
@@ -47,12 +47,12 @@ export default function DetailProyek({ data }) {
         />
       </div>
 
-      <section className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
-        <h2 className="mb-5 text-2xl font-bold text-gray-900 dark:text-white">
+      <section className="rounded-2xl border border-border bg-card p-6">
+        <h2 className="mb-5 text-2xl font-bold text-foreground">
           Fitur dan Hal yang Saya Pelajari
         </h2>
 
-        <ul className="list-inside list-disc space-y-3 text-gray-600 dark:text-gray-300">
+        <ul className="list-inside list-disc space-y-3 text-muted-foreground">
           {data.fitur.map((item, index) => (
             <li key={index}>{item}</li>
           ))}
