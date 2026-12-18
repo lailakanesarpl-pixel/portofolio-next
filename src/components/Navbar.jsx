@@ -25,6 +25,10 @@ export default function Navbar() {
             Proyek
           </Link>
 
+          <Link href="/buku-tamu" className="hover:underline">
+            Buku Tamu
+          </Link>
+
           <Link href="/kontak" className="hover:underline">
             Kontak
           </Link>
