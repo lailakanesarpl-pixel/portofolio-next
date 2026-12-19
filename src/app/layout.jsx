@@ -1,4 +1,5 @@
 
+import { Toaster } from "@/components/ui/sonner";
 import "./globals.css";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
+        <Toaster position="top-center"/>
       </body>
     </html>
   );
