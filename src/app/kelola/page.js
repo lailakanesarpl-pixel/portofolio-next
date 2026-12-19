@@ -37,10 +37,14 @@ export default async function Kelola() {
         );
     }
 
-    const { data: daftarPesan } = await supabaseAdmin
-        .from("buku_tamu")
-        .select("*")
-        .order("created_at", { ascending: false });
+   const { data: daftarPesan, error } = await supabaseAdmin
+    .from("buku_tamu")
+    .select("*")
+    .order("created_at", { ascending: false });
+
+if (error) {
+    console.error("Gagal mengambil pesan:", error);
+}
 
     return (
         <main className="mx-auto w-full max-w-3xl px-4 py-10">
